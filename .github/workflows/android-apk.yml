@@ -4,8 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches:
-      - carpcatcher-kogger-*
-      - carpcatcher-waypoints-*
+      - Waypoints_clean_v1
 
 jobs:
   android:
